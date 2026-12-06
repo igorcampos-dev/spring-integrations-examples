@@ -17,7 +17,7 @@ services:
       SPRING_JPA_SHOW_SQL: false
 
   mysql-db:
-    image: mysql:9.7
+    image: mysql:26.10
     container_name: mysql-db
     ports:
       - "3306:3306"
